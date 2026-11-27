@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, ReactNode } from 'react'
 
 // ─── Direct Paths from Public Folder (No more imports!) ──────────────────────────
 export const resumePdf = '/resume.pdf' 
-export const profilePic = '/profile.jpg'
+export const profilePic = '/profile.png'
 export const volunteerPic1 = '/DICT2.jpg'
 export const projectPic = '/cons.png'
 export const odcLogo = '/onedoc.jpg' 
