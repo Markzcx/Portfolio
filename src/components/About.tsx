@@ -143,9 +143,9 @@ export function About() {
 
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', alignContent: 'start' }} className="about-cards">
               {[
-                { icon: '🏥', label: 'Hospital-grade SLA', desc: '24/7 critical environment support with zero-downtime mandate.' },
-                { icon: '🌐', label: 'Network Architecture', desc: 'VLAN design, ACL policies, and Omada/Cisco deployments.' },
-                { icon: '⚙️', label: 'Automation', desc: 'PowerShell tools for AD provisioning and network monitoring.' },
+                { icon: '🏥', label: 'Hospital-grade SLA', desc: '24/7 critical environment support, Active Directory & BizBox SQL ops.' },
+                { icon: '🌐', label: 'Network Architecture', desc: 'VLAN segmentation, ACLs, firewall rules, WireGuard VPN & Omada/Cisco.' },
+                { icon: '⚙️', label: 'Automation & AI', desc: 'PowerShell, Python & SQLite tools plus AI-assisted scripting & docs.' },
                 { icon: '📋', label: 'CCNA Trained', desc: 'All three CCNAv7 modules: switching, routing, security & automation.' },
               ].map((item) => (
                 <div

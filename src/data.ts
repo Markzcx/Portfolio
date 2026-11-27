@@ -47,29 +47,30 @@ export const EXPERIENCE = [
         client: 'JKQ Hospital',
         tag: 'Healthcare · 24/7 Operations',
         bullets: [
-          'Delivered 24/7 Level 1 & 2 support for critical hospital operations, resolving hardware, OS, and enterprise printer issues to maintain zero downtime.',
-          'Streamlined Active Directory workflows for user provisioning, access control, and onboarding/offboarding.',
-          'Provided Level 1 support for IP phone systems and Cisco-based Network, resolving LAN/WAN connectivity issues and ensuring uninterrupted communication.',
-          'Maintained strict SLA compliance via OS Ticket while handling physical data center operations, including rack-and-stack, structured cabling, and switch deployments.',
+          'Delivered 24/7 Level 1 & Level 2 IT support in a hospital environment, troubleshooting, repairing, and upgrading desktops, operating systems, printers, and IP phones.',
+          'Managed Active Directory tasks including user provisioning, password resets, onboarding/offboarding, and access control.',
+          'Used SQL (SQL Server Management Studio) to correct and modify data through the back end of BizBox hospital applications (HIS, PIS, FMS, MMS).',
+          'Managed incidents and service requests through OS Ticket while troubleshooting LAN/WAN issues and maintaining strict SLA compliance.',
+          'Supported data-center operations including rack-and-stack, structured cabling, and server and network-switch deployment.',
         ],
       },
       {
         client: 'BlueSky Theme Park & Event Center',
         tag: 'Hospitality · Network & POS',
         bullets: [
-          'Acted as Network Administrator, deploying a TP-Link Omada enterprise network with VLANs, ACL policies, and MAC-address whitelisting to secure POS, server, and guest traffic.',
-          'Engineered a custom PowerShell monitoring script and a Zabbix-like dashboard to track real-time network latency and resource performance, significantly speeding up root-cause analysis.',
-          'Maintained high-availability POS systems, desktops, and retail peripherals through proactive troubleshooting.',
-          'Provided end-to-end technical support for POS systems, cash drawers, receipt printers, and backend desktops.',
+          'Acted as Network Administrator for a TP-Link Omada enterprise network, continuously configuring and maintaining switch ports, VLANs, ACL policies, WireGuard VPN, firewall rules, SSIDs, and MAC-address whitelist groups to keep POS, server, employee, and guest networks segmented and reliable.',
+          'Installed and configured network devices including switches, routers, and wireless access points (WAPs).',
+          'Built and deployed a Zabbix-like monitoring system: Python agents on POS units and servers plus SNMP polling of network devices, logged to SQLite and shown on a live web dashboard with Discord alerts for high resource use, lost connections, and unresponsive devices.',
+          'Provided technical support for POS systems, desktops, Microsoft products, and peripherals such as cash drawers and receipt printers, covering installation, configuration, troubleshooting, and preventive maintenance.',
         ],
       },
       {
         client: 'National Electrification Administration - Main Office (NEA)',
         tag: 'Government · Infrastructure Deployment',
         bullets: [
-          'Led the hardware setup and configuration of 60 workstations designated for nationwide branch deployment.',
-          'Developed a PowerShell automation script to streamline bulk application installations and configured Hyper-V-hosted Ubuntu servers.',
-          'Conducted rigorous compatibility testing to ensure seamless, real-time data transmission from endpoints to the NEA Command Center.',
+          'Set up and configured 60 workstations for deployment to NEA branches nationwide.',
+          'Developed a PowerShell automation script to streamline required application installation and Hyper-V-hosted Ubuntu server configuration.',
+          'Tested all 60 workstations for compatibility with applications and websites built by the development team, verifying real-time data transmission to the NEA Command Center in Quezon City.',
         ],
       },
       {
@@ -116,38 +117,40 @@ export const EXPERIENCE = [
 
 export const SKILL_GROUPS = [
   {
-    label: 'Infrastructure',
+    label: 'Networking & Security',
     color: 'blue',
     skills: [
-      'LAN/WAN Troubleshooting', 'Structured Cabling', 'Switch Deployment',
-      'Access Point Setup', 'VLAN Configuration', 'Server Rack & Stack',
-      'Multi-site Support', 'POS Deployment',
+      'LAN/WAN', 'VLANs & Segmentation', 'ACLs & Firewall Rules',
+      'WireGuard VPN', 'TCP/IP, DNS & DHCP', 'Switch & AP Setup',
+      'Structured Cabling', 'Wireless Deployment', 'VSAT Infrastructure',
     ],
   },
   {
-    label: 'Systems & Support',
+    label: 'Systems & Virtualization',
     color: 'violet',
     skills: [
-      'Active Directory', 'Level 1 & 2 Helpdesk', 'User Onboarding/Offboarding',
-      'IP Phone Support', 'Printer Support', 'Remote Troubleshooting',
-      'Endpoint Maintenance', 'SLA Management',
+      'Active Directory', 'Windows Server', 'Hyper-V',
+      'VMware vSphere', 'Ubuntu Server', 'SQL Server (SSMS)',
+      'User Onboarding / Offboarding',
     ],
   },
   {
-    label: 'Network & Operations',
+    label: 'Monitoring & Operations',
     color: 'teal',
     skills: [
-      'Cisco Devices', 'TP-Link Omada', 'VSAT Infrastructure',
-      'ACL Implementation', 'Network Monitoring', 'Incident Response',
-      'Wireless Deployment', 'Connectivity Optimization',
+      'Zabbix', 'SNMP / SNMPv3', 'Custom Python Monitoring',
+      'Wireshark', 'OS Ticket', 'Level 1 & 2 Helpdesk',
+      'Incident & SLA Management', 'Root Cause Analysis',
     ],
   },
   {
-    label: 'Professional',
+    label: 'Automation, AI & Support',
     color: 'amber',
     skills: [
-      'Root Cause Analysis', 'Technical Documentation', 'Cross-team Communication',
-      'Fast Learner', 'Works Under Pressure', 'Customer Service Mindset',
+      'PowerShell', 'Python', 'SQLite',
+      'AI Agents (Claude, Codex, Antigravity, Hermes)',
+      'POS & Peripherals', 'IP Phones & Printers',
+      'Remote Support (AnyDesk)', 'Technical Documentation',
     ],
   },
 ]
@@ -165,16 +168,16 @@ export const PROJECTS = [
 
   {
     title: 'Omada Network Deployment',
-    description: 'Designed and deployed an enterprise-grade Omada-based network with VLAN segmentation and ACL policies for a live commercial environment.',
-    tags: ['TP-Link Omada', 'VLAN', 'ACL', 'Network Design'],
+    description: 'Designed and deployed an enterprise-grade TP-Link Omada network featuring VLAN segmentation, ACL policies, MAC-address filtering, firewall rules, and a WireGuard Remote Access VPN for a live commercial environment.',
+    tags: ['TP-Link Omada', 'WireGuard VPN', 'VLAN', 'ACL', 'Firewall Rules', 'MAC Filtering'],
     size: 'large',
     icon: '🌐',
     images: [omadaPic], // Single Image
   },
   {
-    title: 'Centralized Network Monitoring Platform',
-    description: 'Developed a custom, real-time infrastructure monitoring platform to track POS terminals, servers, and network devices across a large-scale theme park. Engineered a custom backend using Python and SNMPv3 to poll device telemetry (CPU, RAM, latency, interfaces), storing logs securely in a centralized database. The system features a live dashboard with heartbeat status, resource threshold alerts, and automated activity streams to drastically accelerate root-cause analysis and minimize operational downtime.',
-    tags: ['Python', 'SNMPv3', 'Network Monitoring', 'SQLite', 'Codex', 'Claude', 'Dashboard'],
+    title: 'Centralized Network & POS Monitoring Platform',
+    description: 'Developed a custom real-time monitoring platform tracking POS terminals, servers, and network devices across a large theme park. Python agents and SNMPv3 collect CPU, RAM, latency, and interface telemetry into SQLite, shown on a live web dashboard with heartbeat status, threshold alerts, Discord notifications, and activity streams for faster root-cause analysis.',
+    tags: ['Python', 'SNMPv3', 'SQLite', 'Discord Alerts', 'Codex', 'Claude', 'Dashboard'],
     size: 'large',
     icon: '📊',
     images: [monitor1, monitor2, monitor3, monitor4, monitor5],
@@ -188,7 +191,7 @@ export const PROJECTS = [
     images: [ad1, ad2, ad3], // Multiple Images!
   },
   {
-    title: 'Free Wi-Fi 4All  (VSAT Deployment)',
+    title: 'Free Wi-Fi 4All (VSAT Deployment)',
     description: 'Executed end-to-end VSAT satellite deployments across 6 geographically challenging sites—including 4 remote mountainous terrains, 1 isolated island community, and an educational facility. Managed complex hardware setup, precise antenna alignment, structured cabling, and rigorous connectivity testing to establish reliable network links in off-grid locations.',
     tags: ['VSAT', 'Satellite', 'Government', 'Field Deployment'],
     size: 'medium',
@@ -223,9 +226,11 @@ export const CERTS = [
 ]
 
 export const TOOLS = [
-  'AnyDesk', 'Cisco GUI', 'NEC GUI', 'TP-Link Omada OC300 Controller', 'OS Ticketing',
-  'Wireshark', 'VMware vSphere', 'PowerShell', 'Zabbix', 'SQL Server Management Studio',
-  'Hikvision', 'Secure-Link Pro', 'Bizbox (HIS, FMS, PIS, MMS)', 'Hyper-V & Ubuntu Server',
+  'TP-Link Omada OC300 Controller', 'Cisco & NEC Switch GUIs', 'Windows Server',
+  'Active Directory', 'Hyper-V', 'VMware vSphere', 'Ubuntu Server',
+  'SQL Server (SSMS)', 'Zabbix', 'Wireshark', 'OS Ticket', 'PowerShell',
+  'Python', 'SQLite', 'AnyDesk', 'Hikvision', 'Secure-Link Pro',
+  'BizBox (HIS, PIS, FMS, MMS)',
 ]
 
 // ─── Color maps ───────────────────────────────────────────────────────────────
